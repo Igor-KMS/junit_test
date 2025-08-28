@@ -32,6 +32,17 @@ public class PacoteTest {
 
   @Test
   public void negativeTest() {
+    Pacote casoUm = new Pacote('L', 'A', 'N', -100.0);
+    assertEquals(-1.0, casoUm.calcularFrete(), 0);
+
+    Pacote casoDois = new Pacote('X', 'A', 'N', 10.0);
+    assertEquals(-2.0, casoDois.calcularFrete(), 0);
+
+    Pacote casoTres = new Pacote('L', 'X', 'N', 10.0);
+    assertEquals(-3.0, casoTres.calcularFrete(), 0);
+
+    Pacote casoQuatro = new Pacote('L', 'A', 'X', 10.0);
+    assertEquals(-4.0, casoQuatro.calcularFrete(), 0);
   }
 
   @Test
